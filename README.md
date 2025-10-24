@@ -1,11 +1,7 @@
 <h1 align="center">Hi, I'm Jacob</h1>
 <h3 align="center">A passionate developer from Germany</h3>
 
-- I’m currently working on [SyntheticEye - Developing advanced detectors for AI-generated content](https://syntheticeye.dev/)
-
 - I want to improve my skills in **Project Management, Machine Learning, Data Science**
-
-- I’m looking to collaborate on **StudyCrew - Making education accessible, collaborative, and engaging**
 
 - You can find my portfolio website at [jacobheldt.com](https://jacobheldt.com/)
 
